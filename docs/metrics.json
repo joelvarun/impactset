@@ -1,0 +1,38 @@
+{
+  "config": {
+    "modules": 120,
+    "tests": 200,
+    "static_edges": 193,
+    "hidden_dynamic_edges": 34,
+    "train_commits": 600,
+    "eval_commits": 500,
+    "calibrated_threshold": 0.85,
+    "target_recall": 0.98
+  },
+  "results": {
+    "run_all": {
+      "mean_recall": 1.0,
+      "mean_selected_fraction": 1.0,
+      "regressions_caught": 15713,
+      "regressions_escaped": 0,
+      "catch_rate": 1.0,
+      "evaluated_commits": 500
+    },
+    "static_tia": {
+      "mean_recall": 0.8483722704553422,
+      "mean_selected_fraction": 0.12011,
+      "regressions_caught": 12011,
+      "regressions_escaped": 3702,
+      "catch_rate": 0.7643989053649844,
+      "evaluated_commits": 500
+    },
+    "impactset": {
+      "mean_recall": 0.9954592250294364,
+      "mean_selected_fraction": 0.15666999999999998,
+      "regressions_caught": 15667,
+      "regressions_escaped": 46,
+      "catch_rate": 0.9970724877489976,
+      "evaluated_commits": 500
+    }
+  }
+}
